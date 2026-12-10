@@ -1,0 +1,9 @@
+{
+  "name": "MIP Agent Prototype Importer",
+  "id": "1827044978113441276",
+  "api": "1.0.0",
+  "main": "Figma Import.js",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {"allowedDomains": ["none"]}
+}
