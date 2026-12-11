@@ -1,39 +1,20 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MIP Gate Pass · Agent Prototype</title>
-<style>
-  * { box-sizing:border-box }
-  body { margin:0; background:#e0e9f2; color:#122741; font-family:Inter,"Segoe UI",Arial,sans-serif }
-  .toolbar { display:flex; align-items:center; gap:18px; justify-content:space-between; min-height:52px; padding:8px 22px; background:#112a47; color:#fff }
-  .toolbar strong { font-size:14px }
-  .toolbar label { display:flex; align-items:center; gap:9px; font-size:12px }
-  select { background:#fff; color:#122741; border:0; border-radius:5px; padding:6px 10px; font:inherit }
-  #viewport { margin:auto; min-width:720px; position:relative; overflow:hidden; box-shadow:0 10px 40px #112a4724 }
-  #canvas { position:absolute; width:1440px; height:900px; transform-origin:top left; overflow:hidden; background:#f2f6fa }
-  #canvas>* { position:absolute }
-  .text { white-space:pre-wrap; overflow-wrap:break-word; line-height:1.36; pointer-events:none }
-  .hotspot { border:0; background:transparent; border-radius:7px; cursor:pointer }
-  .hotspot:hover { background:#2269a414 }
-  .hotspot:focus-visible, .edit:focus-visible { outline:3px solid #4089bb; outline-offset:2px }
-  .edit { border:1px solid #d6e1ed; background:white; color:#122741; font:14px Inter,"Segoe UI",Arial,sans-serif; padding:0 14px; border-radius:7px }
-  .edit::placeholder { color:#50657d; opacity:1 }
-  textarea.edit { padding:12px 14px; resize:none }
-  .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
-  @media print { .toolbar,.hotspot { display:none } body { background:white } #viewport { box-shadow:none } }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MIP Gate Pass · Agent Portal</title>
+  <link rel="stylesheet" href="portal.css">
 </head>
 <body>
-<header class="toolbar">
-  <strong>MIP Gate Pass · Agent prototype</strong>
-  <label>Jump to screen <select id="screens" aria-label="Jump to screen"></select></label>
-</header>
-<main id="viewport" aria-label="MIP agent prototype"><div id="canvas"></div></main>
-<div id="live" class="sr" role="status"></div>
-<script src="logo.js"></script>
-<script src="design.js"></script>
-<script src="preview.js"></script>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header" id="header"></header>
+  <main id="main" tabindex="-1"></main>
+  <footer class="site-footer" id="footer"></footer>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="announcement" class="sr-only" role="status"></div>
+  <script src="logo.js"></script>
+  <script src="design.js"></script>
+  <script src="preview.js"></script>
 </body>
 </html>

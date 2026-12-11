@@ -403,5 +403,5 @@ const MIP = (() => {
     }
     return cells;
   }
-  return {W,H,names,workflows,initial,draw,symbols,qrCells};
+  return {W,H,names,workflows,fclTypes,documentsFor,initial,draw,symbols,qrCells};
 })();
